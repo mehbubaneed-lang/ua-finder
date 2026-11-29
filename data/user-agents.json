@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T03:52:25.346Z",
+  "lastUpdated": "2026-11-29T03:54:03.888Z",
   "records": [
     {
       "category": "Mac",
@@ -29,7 +29,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -44,7 +44,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -54,7 +54,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -64,7 +64,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -74,7 +74,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -84,7 +84,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -114,16 +114,17 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
       "name": "Windows Browser",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -239,9 +240,10 @@
       "name": "Mac Browser",
       "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -251,7 +253,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -261,7 +263,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -276,7 +278,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Tablet"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -286,7 +288,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -316,7 +318,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -336,7 +338,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -366,7 +368,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -376,7 +378,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -406,7 +408,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -496,7 +498,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -540,7 +542,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -580,7 +582,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -630,7 +632,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -665,7 +667,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -690,7 +692,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -710,7 +712,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -750,7 +752,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -805,7 +807,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -820,7 +822,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -868,7 +870,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -913,7 +915,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -958,7 +960,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1057,7 +1059,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1072,7 +1074,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1284,7 +1286,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1296,7 +1298,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1351,7 +1353,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1375,7 +1377,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1387,7 +1389,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1396,9 +1398,10 @@
       "kind": "observed",
       "source": "ShrekBytes/useragents-data",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1446,7 +1449,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1458,7 +1461,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1470,7 +1473,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1494,7 +1497,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1530,7 +1533,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1542,7 +1545,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1554,7 +1557,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -1566,7 +1569,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1578,7 +1581,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1590,7 +1593,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1602,7 +1605,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Desktop"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -1626,7 +1629,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1775,7 +1778,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -1873,7 +1876,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1882,9 +1885,10 @@
       "kind": "observed",
       "source": "ShrekBytes/useragents-data",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1903,7 +1907,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1915,7 +1919,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1927,7 +1931,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1946,7 +1950,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -1958,7 +1962,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -1970,7 +1974,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Mobile"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2090,7 +2094,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Tablet"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -2126,7 +2130,7 @@
         "WinFuture23 Real World User Agents",
         "ShrekBytes Tablet"
       ],
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2153,7 +2157,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2166,7 +2170,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2218,7 +2222,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-06-08",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -2231,7 +2235,7 @@
         "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2244,7 +2248,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2257,7 +2261,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2296,7 +2300,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2335,7 +2339,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -2361,7 +2365,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2514,7 +2518,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -2527,7 +2531,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2552,7 +2556,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-04-29",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2602,7 +2606,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-04-29",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -2677,7 +2681,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-04-29",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -2690,7 +2694,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2703,7 +2707,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -2741,7 +2745,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-04-29",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -2754,7 +2758,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2767,7 +2771,7 @@
         "WinFuture23 Real World User Agents"
       ],
       "firstSeen": "",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2780,7 +2784,7 @@
         "WinFuture23 Real World User Agents"
       ],
       "firstSeen": "",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2844,7 +2848,7 @@
         "WinFuture23 Real World User Agents"
       ],
       "firstSeen": "",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -2956,7 +2960,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -2994,7 +2998,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3081,7 +3085,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3172,7 +3176,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -3185,7 +3189,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -3198,7 +3202,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3224,7 +3228,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3250,7 +3254,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3263,7 +3267,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3289,7 +3293,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -3302,7 +3306,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3354,7 +3358,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3380,7 +3384,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -3393,7 +3397,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3419,7 +3423,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -3432,7 +3436,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3458,7 +3462,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -3471,7 +3475,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -3522,7 +3526,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -3535,7 +3539,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -3560,7 +3564,7 @@
         "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3573,7 +3577,7 @@
         "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3619,10 +3623,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-04-29",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3647,7 +3652,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3660,7 +3665,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -3673,7 +3678,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3737,7 +3742,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3776,7 +3781,7 @@
         "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -3789,7 +3794,7 @@
         "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3815,7 +3820,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3880,7 +3885,7 @@
         "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Facebook",
@@ -3893,7 +3898,7 @@
         "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-28T03:52:25.346Z"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3928,10 +3933,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3940,10 +3946,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -3964,10 +3971,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -4012,10 +4020,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4024,10 +4033,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4036,10 +4046,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4048,10 +4059,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4060,10 +4072,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4072,10 +4085,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Mac",
@@ -4084,10 +4098,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4108,10 +4123,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4120,10 +4136,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4132,10 +4149,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4144,10 +4162,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -4156,10 +4175,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-05-03",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4168,10 +4188,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4180,10 +4201,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4192,10 +4214,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -4204,10 +4227,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-04-29",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4216,10 +4240,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Windows",
@@ -4240,10 +4265,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4264,10 +4290,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4288,10 +4315,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -4300,10 +4328,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4312,10 +4341,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Linux",
@@ -4324,10 +4354,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Desktop"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4336,10 +4367,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Tablet"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4348,10 +4380,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4360,10 +4393,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "iPhone",
@@ -4372,10 +4406,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4384,10 +4419,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4396,10 +4432,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     },
     {
       "category": "Android",
@@ -4408,10 +4445,11 @@
       "kind": "observed",
       "source": "WinFuture23 Real World User Agents",
       "sources": [
-        "WinFuture23 Real World User Agents"
+        "WinFuture23 Real World User Agents",
+        "ShrekBytes Mobile"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-27"
+      "lastSeen": "2026-11-29T03:54:03.888Z"
     }
   ],
   "sourceReport": [
